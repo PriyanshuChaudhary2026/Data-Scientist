@@ -1,0 +1,4 @@
+pandas
+pydantic>=2
+langgraph
+requests
